@@ -1,18 +1,59 @@
-# React + Vite
+# Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This folder contains the frontend for the project, built with Vite and React.
 
-Currently, two official plugins are available:
+## Contents
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- `index.html` — App HTML entry point.
+- `src/` — React source files.
+	- `main.jsx` — App bootstrap.
+	- `App.jsx` — Main application component.
+	- `api/axios.js` — Axios instance for API calls.
+- `public/` — Static assets served by Vite.
 
-## React Compiler
+## Requirements
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- Node.js 16+ (or LTS)
+- npm or yarn
 
-Note: This will impact Vite dev & build performances.
+## Setup
 
-## Expanding the ESLint configuration
+1. Install dependencies:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+cd Frontend
+npm install
+# or
+# yarn
+```
+
+2. Start the dev server:
+
+```bash
+npm run dev
+```
+
+3. Open the app in your browser at `http://localhost:5173` (default Vite port).
+
+## Build
+
+```bash
+npm run build
+```
+
+The production build will be output to `dist/` by default.
+
+## Linting
+
+Run ESLint (if configured):
+
+```bash
+npm run lint
+```
+
+## Notes
+
+- API base URL and environment-specific settings are configured in the root or in `vite.config.js`.
+- See `package.json` for available scripts.
+
+If you want, I can also add a short developer guide, CI steps, or environment variable examples.
